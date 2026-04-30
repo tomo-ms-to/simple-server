@@ -3,7 +3,7 @@ use std::net::{TcpListener, TcpStream};
 
 fn main() {
     // 8080番ポートで待ち受け開始
-    let listener = TcpListener::bind("127.0.0.1:8080").unwrap();
+    let listener = TcpListener::bind("0.0.0.0:8080").unwrap();
     println!("サーバー起動中: http://127.0.0.1:8080");
 
     for stream in listener.incoming() {
